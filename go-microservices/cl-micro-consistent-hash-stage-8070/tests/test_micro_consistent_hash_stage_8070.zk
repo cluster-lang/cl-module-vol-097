@@ -1,0 +1,10 @@
+// cl-micro-consistent-hash-stage-8070: Test Suite
+import "../mch_8070.zk"
+
+fn test_run():
+    res := vnode_hash_8070(1, 2)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-consistent-hash-stage-8070!")

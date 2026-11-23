@@ -1,0 +1,12 @@
+// cl-micro-metric-histogram-stage-912: Test Suite
+import "../mmh_912.zk"
+
+fn test_run():
+    res := histogram_bucket_bound_912(10.0, 2)
+    diff := res - 59.6000
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.01: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-metric-histogram-stage-912!")

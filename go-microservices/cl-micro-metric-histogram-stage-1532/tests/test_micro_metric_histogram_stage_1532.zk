@@ -1,0 +1,12 @@
+// cl-micro-metric-histogram-stage-1532: Test Suite
+import "../mmh_1532.zk"
+
+fn test_run():
+    res := histogram_bucket_bound_1532(10.0, 2)
+    diff := res - 90.6000
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.01: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-metric-histogram-stage-1532!")

@@ -1,0 +1,12 @@
+// cl-micro-metric-histogram-stage-2746: Test Suite
+import "../mmh_2746.zk"
+
+fn test_run():
+    res := histogram_bucket_bound_2746(10.0, 2)
+    diff := res - 151.3000
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.01: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-metric-histogram-stage-2746!")
